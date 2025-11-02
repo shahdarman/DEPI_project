@@ -2,7 +2,7 @@
 import 'package:flutter/material.dart';
 import 'package:smooth_page_indicator/smooth_page_indicator.dart';
 
-import '../../utils_/app_color.dart';
+import '../../utils/app_color.dart';
 
 SmoothPageIndicator customSmoothPageIndicator ({required PageController controller,required int length}){
   return SmoothPageIndicator(

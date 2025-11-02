@@ -3,6 +3,30 @@ import 'package:flutter/material.dart';
 class CategoriesWidget extends StatelessWidget {
   const CategoriesWidget({super.key});
 
+  void _showFeatureDialog(BuildContext context) {
+    final messages = [
+      "Soon you'll be able to browse and manage a wider range of shopping categories.",
+      "We're working on personalized category suggestions based on your shopping habits.",
+      "Category filtering and sorting features are coming soon!",
+      "Stay tuned for smarter category organization and sharing options.",
+    ];
+    final message = (messages..shuffle()).first;
+
+    showDialog(
+      context: context,
+      builder: (context) => AlertDialog(
+        title: const Text("Categories – Coming Soon"),
+        content: Text(message),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(context),
+            child: const Text("OK"),
+          ),
+        ],
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     return Column(
@@ -16,7 +40,7 @@ class CategoriesWidget extends StatelessWidget {
               style: TextStyle(fontSize: 20, color: Colors.black),
             ),
             TextButton(
-              onPressed: () {},
+              onPressed: () => _showFeatureDialog(context),
               child: const Text(
                 "See All",
                 style: TextStyle(fontSize: 20, color: Colors.black),

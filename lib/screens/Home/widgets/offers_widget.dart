@@ -3,6 +3,30 @@ import 'package:flutter/material.dart';
 class OffersWidget extends StatelessWidget {
   const OffersWidget({super.key});
 
+  void _showFeatureDialog(BuildContext context) {
+    final messages = [
+      "More exciting deals and personalized offers are coming soon!",
+      "We're working on dynamic offers tailored to your shopping preferences.",
+      "Stay tuned! You'll soon be able to browse and filter offers by category.",
+      "Exclusive discounts and seasonal promotions will be available in future updates.",
+    ];
+    final message = (messages..shuffle()).first;
+
+    showDialog(
+      context: context,
+      builder: (context) => AlertDialog(
+        title: const Text("Offers – Coming Soon"),
+        content: Text(message),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(context),
+            child: const Text("OK"),
+          ),
+        ],
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final screenWidth = MediaQuery.of(context).size.width;
@@ -21,7 +45,7 @@ class OffersWidget extends StatelessWidget {
                 style: TextStyle(fontSize: 20, color: Colors.black),
               ),
               TextButton(
-                onPressed: () {},
+                onPressed: () => _showFeatureDialog(context),
                 child: const Text(
                   "See All",
                   style: TextStyle(fontSize: 20, color: Colors.black),
@@ -87,8 +111,7 @@ class OfferCard extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           ClipRRect(
-            borderRadius:
-            const BorderRadius.vertical(top: Radius.circular(20)),
+            borderRadius: const BorderRadius.vertical(top: Radius.circular(20)),
             child: Image.asset(
               image,
               height: 150,

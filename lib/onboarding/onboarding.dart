@@ -1,11 +1,12 @@
 import 'package:collaboration_list/onboarding/widgets/continue_buttons.dart';
 import 'package:collaboration_list/onboarding/widgets/onboarding_tittle_and_subtittle.dart';
 import 'package:collaboration_list/screens/login/screens/login_screen.dart';
-import 'package:collaboration_list/utils_/app_color.dart';
+import 'package:collaboration_list/utils/app_color.dart';
 import 'package:flutter/material.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
-import '../utils_/app_strings.dart';
-import '../utils_/navigation/navigation.dart';
+import '../utils/app_strings.dart';
+import '../utils/navigation/navigation.dart';
 
 List<String> onboardingImage = [
   "assets/images/onboarding01.png",
@@ -75,6 +76,8 @@ class _OnboardingState extends State<Onboarding> {
                   padding: const EdgeInsets.all(6.0),
                   child: ElevatedButton(
                     onPressed: () {
+                      var prefs = SharedPreferences.getInstance();
+                      prefs.then((value) => value.setBool("OnBoardingShown", true));
                       PushNavigation().navigation(context: context, screen: LoginScreen());
                     },
                     style: ElevatedButton.styleFrom(
