@@ -27,7 +27,7 @@ static const String skip="Skip";
   static const String subtitlesignup="Please enter your email and password and confirm your password";
   static const String username="username";
   static const String resetPassword="Reset Password";
-  static const String rest="Rest";
+  static const String rest="Reset";
 
 
 }
