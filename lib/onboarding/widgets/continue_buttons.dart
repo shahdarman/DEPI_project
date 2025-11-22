@@ -63,7 +63,7 @@ class ContinueButtons extends StatelessWidget {
                 padding: EdgeInsets.symmetric(horizontal: 120 , vertical: 10)
               ),
               child: Text(
-                AppStrings.conntinue,
+                AppStrings.continueText,
                 style: TextStyle(
                   color: AppColor.textColor,
                   fontSize: 18,
