@@ -66,7 +66,7 @@ class ContinueButtons extends StatelessWidget {
                 AppStrings.continueText,
                 style: TextStyle(
                   color: AppColor.textColor,
-                  fontSize: 18,
+                  fontSize: 17,
                   fontWeight: FontWeight.bold,
                 ),
               ),

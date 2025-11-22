@@ -1,9 +1,9 @@
+import 'package:collaboration_list/utils/app_strings.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../../firebase/services/auth_cubit.dart';
 import '../../../firebase/services/auth_state.dart';
 import '../../../utils/app_color.dart';
-import '../../../utils/app_strings.dart';
 import '../../../utils/navigation/navigation.dart';
 import '../../../utils/validator/app_validator.dart';
 import '../../../utils/widgets/custom_text.dart';
