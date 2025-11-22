@@ -112,7 +112,7 @@ class ResetForm extends StatelessWidget {
                         width: 300,
                         height: 50,
                         buttonText:
-                        state is AuthLoading ? "Loading..." : AppStrings.rest,
+                        state is AuthLoading ? "Loading..." : AppStrings.resetText,
                         onTap: () {
                           if (_formKey.currentState!.validate()) {
                             context.read<AuthCubit>().updatePassword(
