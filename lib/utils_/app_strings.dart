@@ -10,7 +10,7 @@ class AppStrings {
     "Organized Shopping Made Easy",
   ];
 static const String skip="Skip";
-  static const String conntinue = "Continue";
+static String continueText = "Continue";
   static const title4 = "Learn Anytime,Anywhere";
   static const subtitle4 =
       "Access knowledge at your fingertips with flexible learning options.";
@@ -27,7 +27,7 @@ static const String skip="Skip";
   static const String subtitlesignup="Please enter your email and password and confirm your password";
   static const String username="username";
   static const String resetPassword="Reset Password";
-  static const String rest="Rest";
+  static const String resetText="Reset";
 
 
 }

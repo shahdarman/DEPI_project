@@ -1,7 +1,7 @@
 
 import 'package:flutter/cupertino.dart';
 
-import '../../utils_/app_color.dart';
+import '../../utils/app_color.dart';
 
 class OnboardingTittleAndSubTittle extends StatelessWidget {
   const OnboardingTittleAndSubTittle({super.key,required this.subTittle,required this.tittle});

@@ -1,13 +1,14 @@
 import 'package:collaboration_list/onboarding/widgets/smooth_page_indicator.dart';
 import 'package:collaboration_list/screens/login/screens/login_screen.dart';
 import 'package:flutter/material.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
-import '../../utils_/app_color.dart';
-import '../../utils_/app_strings.dart';
-import '../../utils_/local_data_helper/cache_helper.dart';
-import '../../utils_/local_data_helper/local_data_keys.dart';
-import '../../utils_/navigation/navigation.dart';
-import '../../utils_/widgets/custom_text_button.dart';
+import '../../utils/app_color.dart';
+import '../../utils/app_strings.dart';
+import '../../utils/local_data_helper/cache_helper.dart';
+import '../../utils/local_data_helper/local_data_keys.dart';
+import '../../utils/navigation/navigation.dart';
+import '../../utils/widgets/custom_text_button.dart';
 
 class ContinueButtons extends StatelessWidget {
   const ContinueButtons({
@@ -36,6 +37,8 @@ class ContinueButtons extends StatelessWidget {
             child: ElevatedButton(
               onPressed: () {
                 if (isLast) {
+                  var prefs = SharedPreferences.getInstance();
+                  prefs.then((value) => value.setBool("OnBoardingShown", true));
                   PushNavigation().navigation(
                     context: context,
                     screen: LoginScreen(),
@@ -60,10 +63,10 @@ class ContinueButtons extends StatelessWidget {
                 padding: EdgeInsets.symmetric(horizontal: 120 , vertical: 10)
               ),
               child: Text(
-                AppStrings.conntinue,
+                AppStrings.continueText,
                 style: TextStyle(
                   color: AppColor.textColor,
-                  fontSize: 18,
+                  fontSize: 17,
                   fontWeight: FontWeight.bold,
                 ),
               ),
