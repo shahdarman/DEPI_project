@@ -29,7 +29,7 @@ class CustomTextField extends StatelessWidget {
       child: TextFormField(
         style: TextStyle(
             color: AppColor.textColor,
-            fontSize: 20
+            fontSize: 16
         ),
         controller: controller,
         obscureText:hideInput,

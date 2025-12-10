@@ -127,7 +127,7 @@ class LoginForm extends StatelessWidget {
                     const SizedBox(height: 10),
 
                     Align(
-                      alignment: Alignment.centerRight,
+                      alignment: Alignment.bottomRight,
                       child: TextButton(
                         onPressed: () {
                           PushNavigation().navigation(
